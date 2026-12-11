@@ -1,7 +1,8 @@
-# Последний AI/ML-дайджест
+# Последний выпуск / Latest issue
 
-Актуальный выпуск: **4 ноября 2026**
+2026-12-11
 
-➡️ [Открыть выпуск](archive/2026/11/2026-11-04.md)
+- [Русский](archive/2026/12/2026-12-11/ru.md)
+- [English](archive/2026/12/2026-12-11/en.md)
 
-[Архив по датам](README.md) · [Research](tags/research.md) · [Models](tags/models.md) · [Agents](tags/agents.md) · [Banking & Decision Science](tags/banking-decision-science.md) · [Infrastructure & Economics](tags/infrastructure-economics.md) · [Safety & Regulation](tags/safety-regulation.md)
+[Архив / Archive](README.md)

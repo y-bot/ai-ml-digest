@@ -1,8 +1,9 @@
-# Infrastructure & AI Economics
+# Инфраструктура и экономика AI / Infrastructure & AI economics
 
-[← На главную](../README.md)
+[Архив / Archive](../README.md)
 
-- [28.10.2026](../archive/2026/10/2026-10-28.md) — frontier-AI financing, HBM, macro stress
-- [30.10.2026](../archive/2026/10/2026-10-30.md) — hyperscaler capex and cash flow
-- [02.11.2026](../archive/2026/11/2026-11-02.md) — South Korea investment plans, data-centre delays
-- [04.11.2026](../archive/2026/11/2026-11-04.md) — Schwarz/Bull, AMD warrants, investment concentration
+## 2026-12-11
+
+- [Ai2: предварительные результаты следующего Olmo](../archive/2026/12/2026-12-11/ru.md#news-1) · [Ai2: preliminary results for the next Olmo](../archive/2026/12/2026-12-11/en.md#news-1)
+- [ЕЦБ: киберустойчивость банков в эпоху AI](../archive/2026/12/2026-12-11/ru.md#news-5) · [ECB: banking cyber resilience in the AI era](../archive/2026/12/2026-12-11/en.md#news-5)
+- [Cohere Transcribe 2: открытые веса для распознавания речи](../archive/2026/12/2026-12-11/ru.md#news-6) · [Cohere Transcribe 2: open weights for speech recognition](../archive/2026/12/2026-12-11/en.md#news-6)

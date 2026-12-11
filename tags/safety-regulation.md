@@ -1,8 +1,7 @@
-# Safety & Regulation
+# Безопасность и регулирование / Safety & regulation
 
-[← На главную](../README.md)
+[Архив / Archive](../README.md)
 
-- [28.10.2026](../archive/2026/10/2026-10-28.md) — agent sandbox incidents and control
-- [30.10.2026](../archive/2026/10/2026-10-30.md) — instruction violations, Model Spec, infrastructure permits
-- [02.11.2026](../archive/2026/11/2026-11-02.md) — Project SAGE and agent governance
-- [04.11.2026](../archive/2026/11/2026-11-04.md) — EU copyright and financial-regulatory risk
+## 2026-12-11
+
+- [ЕЦБ: киберустойчивость банков в эпоху AI](../archive/2026/12/2026-12-11/ru.md#news-5) · [ECB: banking cyber resilience in the AI era](../archive/2026/12/2026-12-11/en.md#news-5)

@@ -1,7 +1,9 @@
-# Models
+# Модели / Models
 
-[← На главную](../README.md)
+[Архив / Archive](../README.md)
 
-- [28.10.2026](../archive/2026/10/2026-10-28.md) — Genie 4, Liquid AI LFM3, GPT-6.1 Terra
-- [30.10.2026](../archive/2026/10/2026-10-30.md) — Gemini 4 Carbon, Mistral Large 4
-- [02.11.2026](../archive/2026/11/2026-11-02.md) — GPT-6 Rosalind Research
+## 2026-12-11
+
+- [Ai2: предварительные результаты следующего Olmo](../archive/2026/12/2026-12-11/ru.md#news-1) · [Ai2: preliminary results for the next Olmo](../archive/2026/12/2026-12-11/en.md#news-1)
+- [Gemini agent: корпоративные агенты и выбор моделей](../archive/2026/12/2026-12-11/ru.md#news-2) · [Gemini agent: enterprise agents and model choice](../archive/2026/12/2026-12-11/en.md#news-2)
+- [Cohere Transcribe 2: открытые веса для распознавания речи](../archive/2026/12/2026-12-11/ru.md#news-6) · [Cohere Transcribe 2: open weights for speech recognition](../archive/2026/12/2026-12-11/en.md#news-6)

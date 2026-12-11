@@ -1,31 +1,28 @@
 # AI/ML Digest
 
-Публичный архив аналитических AI/ML-дайджестов на русском языке.
+Публичный аналитический дайджест по AI/ML · Public analytical AI/ML digest
 
-> Публикуемая версия проходит отдельную проверку на отсутствие персональной информации и персональных данных.
+## Последний выпуск / Latest issue
 
-## Последний выпуск
+**2026-12-11** — [Русский](archive/2026/12/2026-12-11/ru.md) · [English](archive/2026/12/2026-12-11/en.md)
 
-- [04.11.2026](archive/2026/11/2026-11-04.md)
+## Архив / Archive
 
-## Архив
+| Date / Дата | Русский | English | Topics / Темы |
+|---|---|---|---|
+| 2026-12-11 | [Читать](archive/2026/12/2026-12-11/ru.md) | [Read](archive/2026/12/2026-12-11/en.md) | Olmo, Gemini, Databricks, RCT, ECB, ASR |
 
-| Дата | Выпуск | Ключевые темы |
-|---|---|---|
-| 04.11.2026 | [Открыть](archive/2026/11/2026-11-04.md) | world models, EU infrastructure, AI economics, regulation |
-| 02.11.2026 | [Открыть](archive/2026/11/2026-11-02.md) | agents, causal RL, banking governance, infrastructure |
-| 30.10.2026 | [Открыть](archive/2026/10/2026-10-30.md) | specialized agents, frontier models, cloud economics, safety |
-| 28.10.2026 | [Открыть](archive/2026/10/2026-10-28.md) | AI for Science, Decision Science, efficient models, AI finance |
+## Темы / Topics
 
-## Темы
+- [Исследования / Research](tags/research.md)
+- [Модели / Models](tags/models.md)
+- [Агенты / Agents](tags/agents.md)
+- [Банковские риски и Decision Science / Banking risk & Decision Science](tags/banking-decision-science.md)
+- [Инфраструктура и экономика AI / Infrastructure & AI economics](tags/infrastructure-economics.md)
+- [Безопасность и регулирование / Safety & regulation](tags/safety-regulation.md)
 
-- [Research](tags/research.md)
-- [Models](tags/models.md)
-- [Agents](tags/agents.md)
-- [Banking & Decision Science](tags/banking-decision-science.md)
-- [Infrastructure & AI Economics](tags/infrastructure-economics.md)
-- [Safety & Regulation](tags/safety-regulation.md)
+## О дайджесте / About
 
-## Навигация
+Модели, исследования, инструменты, инфраструктура, регулирование и прикладные выводы для ML, статистики и Decision Science. / Models, research, tools, infrastructure, regulation and practical implications for ML, statistics and Decision Science.
 
-Каждый выпуск содержит ссылки на предыдущий/следующий выпуск и устойчивый идентификатор формата `YYYY-MM-DD/#NNN`.
+Выпуски на русском и английском содержат одинаковые факты, ссылки и выводы. / Russian and English issues contain the same facts, links and conclusions.

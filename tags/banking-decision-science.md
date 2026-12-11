@@ -1,8 +1,9 @@
-# Banking & Decision Science
+# Банковские риски и Decision Science / Banking risk & Decision Science
 
-[← На главную](../README.md)
+[Архив / Archive](../README.md)
 
-- [28.10.2026](../archive/2026/10/2026-10-28.md) — value of information, Bank of Korea stress scenario
-- [30.10.2026](../archive/2026/10/2026-10-30.md) — specialized financial agents, model routing, AI-capex
-- [02.11.2026](../archive/2026/11/2026-11-02.md) — causal RL, HKMA Project SAGE
-- [04.11.2026](../archive/2026/11/2026-11-04.md) — AI investment concentration and credit-risk channels
+## 2026-12-11
+
+- [Databricks Genie for Financial Services: семантика банковских данных](../archive/2026/12/2026-12-11/ru.md#news-3) · [Databricks Genie for Financial Services: banking data semantics](../archive/2026/12/2026-12-11/en.md#news-3)
+- [RCT Anthropic: больше начатых исследований, но не публикаций](../archive/2026/12/2026-12-11/ru.md#news-4) · [Anthropic RCT: more projects started, but not more papers](../archive/2026/12/2026-12-11/en.md#news-4)
+- [ЕЦБ: киберустойчивость банков в эпоху AI](../archive/2026/12/2026-12-11/ru.md#news-5) · [ECB: banking cyber resilience in the AI era](../archive/2026/12/2026-12-11/en.md#news-5)
