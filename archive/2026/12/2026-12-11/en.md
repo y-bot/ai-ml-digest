@@ -1,6 +1,6 @@
 # AI/ML Digest — 2026-12-11
 
-[Archive](../../../../README.md) · [Русский](ru.md) · [Latest issue](../../../../latest.md)
+[Archive](../../../../README.md) · [Русский](ru.md) · [Latest issue](../../../../latest.md) · [Next issue](../2026-12-14/en.md)
 
 **Coverage:** 7–10 December 2026
 
