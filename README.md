@@ -4,12 +4,13 @@
 
 ## Последний выпуск / Latest issue
 
-**2026-12-14** — [Русский](archive/2026/12/2026-12-14/ru.md) · [English](archive/2026/12/2026-12-14/en.md)
+**2026-12-30** — [Русский](archive/2026/12/2026-12-30/ru.md) · [English](archive/2026/12/2026-12-30/en.md)
 
 ## Архив / Archive
 
 | Date / Дата | Русский | English | Topics / Темы |
 |---|---|---|---|
+| 2026-12-30 | [Читать](archive/2026/12/2026-12-30/ru.md) | [Read](archive/2026/12/2026-12-30/en.md) | DORA, EU AI panel, Mistral, Gemini Decision, METR, RSIBench |
 | 2026-12-14 | [Читать](archive/2026/12/2026-12-14/ru.md) | [Read](archive/2026/12/2026-12-14/en.md) | Astra, CANOS, EU cybersecurity, CRA, BoE |
 | 2026-12-11 | [Читать](archive/2026/12/2026-12-11/ru.md) | [Read](archive/2026/12/2026-12-11/en.md) | Olmo, Gemini, Databricks, RCT, ECB, ASR |
 

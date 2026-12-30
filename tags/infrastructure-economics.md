@@ -2,6 +2,11 @@
 
 [Архив / Archive](../README.md)
 
+## 2026-12-30
+
+- [DORA: критические поставщики и первое совместное апелляционное решение](../archive/2026/12/2026-12-30/ru.md#news-1) · [DORA: critical providers and first joint appeal decision](../archive/2026/12/2026-12-30/en.md#news-1)
+- [Mistral 5 Nano и Flash: экономика европейских моделей](../archive/2026/12/2026-12-30/ru.md#news-3) · [Mistral 5 Nano and Flash: economics of European models](../archive/2026/12/2026-12-30/en.md#news-3)
+
 ## 2026-12-14
 
 - [DeepMind CANOS: физически ограниченное ML для оптимизации энергосетей](../archive/2026/12/2026-12-14/ru.md#news-2) · [DeepMind CANOS: physics-constrained ML for grid optimization](../archive/2026/12/2026-12-14/en.md#news-2)

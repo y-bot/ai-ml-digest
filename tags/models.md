@@ -2,6 +2,11 @@
 
 [Архив / Archive](../README.md)
 
+## 2026-12-30
+
+- [Mistral 5 Nano и Flash: экономика европейских моделей](../archive/2026/12/2026-12-30/ru.md#news-3) · [Mistral 5 Nano and Flash: economics of European models](../archive/2026/12/2026-12-30/en.md#news-3)
+- [Gemini Decision 2: вероятностный интерфейс](../archive/2026/12/2026-12-30/ru.md#news-4) · [Gemini Decision 2: probabilistic interface](../archive/2026/12/2026-12-30/en.md#news-4)
+
 ## 2026-12-14
 
 - [GPT-6.3 Astra: более длительная автономная работа и новые риски](../archive/2026/12/2026-12-14/ru.md#news-1) · [GPT-6.3 Astra: longer autonomous work and new risks](../archive/2026/12/2026-12-14/en.md#news-1)
